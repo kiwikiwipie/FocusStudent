@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom'; 
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from './lib/firebase';
 
@@ -28,7 +28,7 @@ export default function App() {
   if (loading) return <div className="p-10 text-center font-bold">Loading FocusStudent...</div>;
 
   return (
-    <Router>
+    <>
       <Navbar user={user} />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -43,6 +43,6 @@ export default function App() {
         <Route path="/service" element={user ? <Service user={user} /> : <Navigate to="/login" />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-    </Router>
+    </>
   );
 }

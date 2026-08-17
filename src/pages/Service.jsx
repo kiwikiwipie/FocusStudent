@@ -3,14 +3,15 @@ import { db } from '../lib/firebase';
 import { collection, addDoc, updateDoc, deleteDoc, doc, query, where, onSnapshot } from 'firebase/firestore';
 
 const BACKGROUNDS = [
-  { name: 'Cozy Library', url: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80' },
-  { name: 'Calm Nature', url: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80' },
-  { name: 'Rainy Window', url: 'https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=1200&q=80' }
+  { name: 'Cozy Library', url: '/FocusStudent/image/library.jpg' },
+  { name: 'Calm Nature', url: '/FocusStudent/image/nature.jpg' },
+  { name: 'Rainy Window', url: '/FocusStudent/image/rainywindow.jpg' }
 ];
 
 const AUDIO_TRACKS = [
-  { name: 'Lo-Fi Chill', url: 'https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3' },
-  { name: 'Gentle Rain', url: 'https://cdn.pixabay.com/download/audio/2021/09/06/audio_8c8728a213.mp3' }
+  { name: 'Lo-Fi Chill', url: '/FocusStudent/audio/avanti.mp3' },
+  { name: 'Gentle Rain', url: '/FocusStudent/audio/rain.mp3' },
+  { name: 'Soft Music', url: '/FocusStudent/audio/kyoto.mp3' }
 ];
 
 export default function Service({ user }) {
